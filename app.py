@@ -7427,6 +7427,15 @@ def reconfigure_page():
                 "transmit delay or audio emphasis settings.",
             },
             {
+                "id": "port_ident",
+                "label": "Per-port identification and announcements",
+                "route": "port_ident_page",
+                "description": (
+                    "Change identification settings and upload short "
+                    "or long announcement audio for each enabled port."
+                ),
+            },
+            {
                 "id": "port_squelch",
                 "label": "Receiver squelch / COS",
                 "route": "port_squelch_page",
